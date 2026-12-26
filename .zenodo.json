@@ -1,0 +1,28 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "affiliation": "Spark AI NLP, Fredericton, New Brunswick, Canada",
+      "name": "Brisson, Jean-Fran\u00e7ois",
+      "orcid": "0009-0000-9778-5374"
+    }
+  ],
+  "description": "<p>Technology should help everyone feel respected. Dignity by Design: physical adaptive AI ecosystem concept for accessibility and human dignity. Research/design prototype. Zero external replication so far. FAILs and negative results are kept in the repository.</p>",
+  "keywords": [
+    "synthetic",
+    "negative results",
+    "reproducible",
+    "zero external replication"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sparkainlp-x/Dignity-by-Design-The-Physical-Adaptive-AI-Ecosystem",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "title": "Dignity by Design The Physical Adaptive AI Ecosystem",
+  "upload_type": "software",
+  "version": "0.1.0"
+}
